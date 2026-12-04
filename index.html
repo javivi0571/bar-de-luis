@@ -1,0 +1,695 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BAR DE LUIS | Darts Team</title>
+
+    <link rel="stylesheet" href="bdl_estilo.css">
+</head>
+
+<body>
+
+    <!-- CABECERA -->
+    <header>
+        <div class="logo">
+            <h1>BAR DE <span>LUIS</span></h1>
+            <p>DARTS TEAM · LEPE (HUELVA)</p>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#equipaciones">Equipaciones</a></li>
+                <li><a href="#favoritos">Favoritos</a></li>
+                <li><a href="#ranking">Ranking</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- PRESENTACIÓN -->
+        <section id="inicio" class="presentacion">
+
+            <div class="contenido-presentacion">
+
+                <p class="etiqueta">🎯 DESDE LEPE PARA EL MUNDO</p>
+
+                <h2>UNA DIANA.<br>
+                    MIL HISTORIAS.<br>
+                    <span>UN SOLO EQUIPO.</span>
+                </h2>
+
+                <p>
+                    En el Bar de Luis los dardos son mucho más que un deporte.
+                    Son amistad, competición y pasión por cada lanzamiento.
+                    Representamos a Lepe y llevamos nuestros colores con orgullo.
+                </p>
+
+                <a href="#equipaciones" class="boton-principal">
+                    DESCUBRE NUESTRAS EQUIPACIONES
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- IDENTIDAD DEL EQUIPO -->
+        <section class="identidad">
+
+            <div class="identidad-contenido">
+
+                <p class="subtitulo">NUESTRA ESENCIA</p>
+
+                <h2>MUCHO MÁS QUE UN BAR</h2>
+
+                <p>
+                    En el Bar de Luis, hemos creado un
+                    punto de encuentro para los amantes de los dardos.
+                    Entre dianas, partidas y buenos momentos ha nacido
+                    una afición que nos une dentro y fuera de la competición.
+                </p>
+
+                <p>
+                    Cada lanzamiento cuenta, cada partida importa y cada
+                    equipación representa el orgullo de pertenecer a esta familia.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- CATÁLOGO -->
+        <section id="equipaciones" class="catalogo">
+
+            <div class="titulo-seccion">
+
+                <p>COLECCIÓN OFICIAL · BAR DE LUIS</p>
+
+                <h2>NUESTRAS EQUIPACIONES</h2>
+
+                <span>
+                    Elige tus colores, apoya a tu favorita y forma parte del equipo.
+                </span>
+
+            </div>
+
+            <div class="productos">
+
+                <article class="producto" data-id="1">
+
+                    <div class="imagen-producto">
+                        <img src="imagenes/equipacion1.jpg"
+                             alt="Lui Simpsons">
+                    </div>
+
+                    <div class="informacion">
+
+                        <h3>LUI SIMPSONS</h3>
+
+                        <p class="descripcion">
+                            Un diseño elegante para quienes prefieren
+                            la precisión y la discreción.
+                        </p>
+
+                        <span class="precio">20,00 €</span>
+
+                        <div class="acciones">
+
+                            <button class="favorito"
+                                    onclick="alternarFavorito('1')">
+                                ♡ Favoritos
+                            </button>
+
+                            <button class="like"
+                                    onclick="alternarLike('1')">
+                                ♡ Me gusta
+                                <span class="contador">0</span>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <article class="producto" data-id="2">
+
+                    <div class="imagen-producto">
+                        <img src="imagenes/equipacion2.jpg"
+                             alt="Equipación Lepera">
+                        <span class="etiqueta-producto">MÁS VENDIDA</span>
+                    </div>
+
+                    <div class="informacion">
+
+                        <h3>LA LEPERA</h3>
+
+                        <p class="descripcion">
+                            Un diseño elegante para quienes prefieren
+                            la precisión y la discreción.
+                        </p>
+
+                        <span class="precio">20,00 €</span>
+
+                        <div class="acciones">
+
+                            <button class="favorito"
+                                    onclick="alternarFavorito('2')">
+                                ♡ Favoritos
+                            </button>
+
+                            <button class="like"
+                                    onclick="alternarLike('2')">
+                                ♡ Me gusta
+                                <span class="contador">0</span>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <article class="producto" data-id="3">
+
+                    <div class="imagen-producto">
+                        <img src="imagenes/equipacion3.jpg"
+                             alt="Equipación Triple 20">
+                    </div>
+
+                    <div class="informacion">
+
+                        <h3>TRIPLE 20</h3>
+
+                        <p class="descripcion">
+                            Inspirada en la casilla más deseada de la diana.
+                            Aquí se viene a sumar puntos.
+                        </p>
+
+                        <span class="precio">38,00 €</span>
+
+                        <div class="acciones">
+
+                            <button class="favorito"
+                                    onclick="alternarFavorito('3')">
+                                ♡ Favoritos
+                            </button>
+
+                            <button class="like"
+                                    onclick="alternarLike('3')">
+                                ♡ Me gusta
+                                <span class="contador">0</span>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <article class="producto" data-id="4">
+
+                    <div class="imagen-producto">
+                        <img src="imagenes/equipacion4.jpg"
+                             alt="Equipación Bullseye">
+                    </div>
+
+                    <div class="informacion">
+
+                        <h3>BULLSEYE</h3>
+
+                        <p class="descripcion">
+                            Directos al centro. Un diseño para los que
+                            nunca pierden de vista el objetivo.
+                        </p>
+
+                        <span class="precio">36,00 €</span>
+
+                        <div class="acciones">
+
+                            <button class="favorito"
+                                    onclick="alternarFavorito('4')">
+                                ♡ Favoritos
+                            </button>
+
+                            <button class="like"
+                                    onclick="alternarLike('4')">
+                                ♡ Me gusta
+                                <span class="contador">0</span>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- FAVORITOS -->
+        <section id="favoritos" class="favoritos-seccion">
+
+            <div class="titulo-seccion">
+
+                <p>TU COLECCIÓN PERSONAL</p>
+
+                <h2>MIS FAVORITOS <span>♡</span></h2>
+
+                <span>
+                    Aquí encontrarás las equipaciones que hayas guardado.
+                </span>
+
+            </div>
+
+            <div id="lista-favoritos" class="productos"></div>
+
+            <p id="mensaje-favoritos" class="mensaje-vacio">
+                Todavía no tienes equipaciones favoritas.
+                ¡Añade alguna desde nuestra colección!
+            </p>
+
+        </section>
+
+
+        <!-- RANKING -->
+        <section id="ranking" class="ranking-seccion">
+
+            <div class="titulo-seccion">
+
+                <p>LA VOZ DE NUESTRA AFICIÓN</p>
+
+                <h2>EL FAVORITO DE LA AFICIÓN</h2>
+
+                <span>
+                    Descubre qué equipación está conquistando a los jugadores.
+                </span>
+
+            </div>
+
+            <div class="ranking-destacado">
+
+                <div class="trofeo">🏆</div>
+
+                <p class="subtitulo">LÍDER DEL RANKING</p>
+
+                <h3 id="nombre-ganador">TODAVÍA NO HAY VOTOS</h3>
+
+                <p id="votos-ganador">
+                    ¡Sé el primero en votar!
+                </p>
+
+            </div>
+
+            <h3 class="titulo-ranking">CLASIFICACIÓN GENERAL</h3>
+
+            <div id="lista-ranking" class="lista-ranking"></div>
+
+        </section>
+
+
+        <!-- MENSAJE FINAL -->
+        <section class="frase-final">
+
+            <p>DESDE LEPE, CON PUNTERÍA.</p>
+
+            <h2>¡QUE NO SE ESCAPE LA DIANA!</h2>
+
+            <span>BAR DE LUIS · DARTS TEAM</span>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+
+        <h2>BAR DE <span>LUIS</span></h2>
+
+        <p>Lepe, Huelva · Una afición que nos une.</p>
+
+        <p class="frase-footer">
+            No importa dónde caiga el primer dardo,
+            lo importante es disfrutar de la partida.
+        </p>
+
+        <small>
+            © 2026 BAR DE LUIS - Todos los derechos reservados.
+        </small>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+        const equipaciones = [
+
+            {
+                id: "1",
+                nombre: "FUEGO DORADO",
+                precio: "35,00 €",
+                descripcion: "Negro y amarillo. Los colores que representan nuestra pasión por los dardos.",
+                imagen: "imagenes/equipacion1.jpg"
+            },
+
+            {
+                id: "2",
+                nombre: "BLACK TARGET",
+                precio: "32,00 €",
+                descripcion: "Un diseño elegante para quienes prefieren la precisión y la discreción.",
+                imagen: "imagenes/equipacion2.jpg"
+            },
+
+            {
+                id: "3",
+                nombre: "TRIPLE 20",
+                precio: "38,00 €",
+                descripcion: "Inspirada en la casilla más deseada de la diana. Aquí se viene a sumar puntos.",
+                imagen: "imagenes/equipacion3.jpg"
+            },
+
+            {
+                id: "4",
+                nombre: "BULLSEYE",
+                precio: "36,00 €",
+                descripcion: "Directos al centro. Un diseño para los que nunca pierden de vista el objetivo.",
+                imagen: "imagenes/equipacion4.jpg"
+            }
+
+        ];
+
+
+        let favoritos = JSON.parse(
+            localStorage.getItem("favoritosBarLuis")
+        ) || [];
+
+        let votos = JSON.parse(
+            localStorage.getItem("votosBarLuis")
+        ) || {};
+
+        let misLikes = JSON.parse(
+            localStorage.getItem("misLikesBarLuis")
+        ) || [];
+
+
+        function alternarFavorito(id) {
+
+            if (favoritos.includes(id)) {
+
+                favoritos = favoritos.filter(
+                    favorito => favorito !== id
+                );
+
+            } else {
+
+                favoritos.push(id);
+
+            }
+
+            localStorage.setItem(
+                "favoritosBarLuis",
+                JSON.stringify(favoritos)
+            );
+
+            actualizarPagina();
+
+        }
+
+
+        function alternarLike(id) {
+
+            if (!votos[id]) {
+                votos[id] = 0;
+            }
+
+            if (misLikes.includes(id)) {
+
+                votos[id] = Math.max(0, votos[id] - 1);
+
+                misLikes = misLikes.filter(
+                    like => like !== id
+                );
+
+            } else {
+
+                votos[id]++;
+
+                misLikes.push(id);
+
+            }
+
+            localStorage.setItem(
+                "votosBarLuis",
+                JSON.stringify(votos)
+            );
+
+            localStorage.setItem(
+                "misLikesBarLuis",
+                JSON.stringify(misLikes)
+            );
+
+            actualizarPagina();
+
+        }
+
+
+        function mostrarFavoritos() {
+
+            const contenedor = document.getElementById(
+                "lista-favoritos"
+            );
+
+            const mensaje = document.getElementById(
+                "mensaje-favoritos"
+            );
+
+            contenedor.innerHTML = "";
+
+            const seleccionados = equipaciones.filter(
+                producto => favoritos.includes(producto.id)
+            );
+
+            if (seleccionados.length === 0) {
+
+                mensaje.style.display = "block";
+
+                return;
+
+            }
+
+            mensaje.style.display = "none";
+
+            seleccionados.forEach(producto => {
+
+                const tarjeta = document.createElement("article");
+
+                tarjeta.className = "producto";
+
+                tarjeta.innerHTML = `
+
+                    <div class="imagen-producto">
+
+                        <img src="${producto.imagen}"
+                             alt="${producto.nombre}">
+
+                    </div>
+
+                    <div class="informacion">
+
+                        <h3>${producto.nombre}</h3>
+
+                        <p class="descripcion">
+                            ${producto.descripcion}
+                        </p>
+
+                        <span class="precio">
+                            ${producto.precio}
+                        </span>
+
+                        <div class="acciones">
+
+                            <button class="favorito activo"
+                                    onclick="alternarFavorito('${producto.id}')">
+                                ♥ Guardado
+                            </button>
+
+                            <button class="like ${misLikes.includes(producto.id) ? "activo" : ""}"
+                                    onclick="alternarLike('${producto.id}')">
+                                ${misLikes.includes(producto.id) ? "♥ Me gusta" : "♡ Me gusta"}
+                                <span class="contador">
+                                    ${votos[producto.id] || 0}
+                                </span>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                `;
+
+                contenedor.appendChild(tarjeta);
+
+            });
+
+        }
+
+
+        function actualizarBotones() {
+
+            document.querySelectorAll(".producto[data-id]").forEach(
+                tarjeta => {
+
+                    const id = tarjeta.dataset.id;
+
+                    const botonFavorito = tarjeta.querySelector(".favorito");
+
+                    const botonLike = tarjeta.querySelector(".like");
+
+                    const contador = tarjeta.querySelector(".contador");
+
+
+                    if (favoritos.includes(id)) {
+
+                        botonFavorito.classList.add("activo");
+
+                        botonFavorito.innerHTML = "♥ Guardado";
+
+                    } else {
+
+                        botonFavorito.classList.remove("activo");
+
+                        botonFavorito.innerHTML = "♡ Favoritos";
+
+                    }
+
+
+                    if (misLikes.includes(id)) {
+
+                        botonLike.classList.add("activo");
+
+                        botonLike.innerHTML = "♥ Me gusta";
+
+                    } else {
+
+                        botonLike.classList.remove("activo");
+
+                        botonLike.innerHTML = "♡ Me gusta";
+
+                    }
+
+                    contador.textContent = votos[id] || 0;
+
+                }
+            );
+
+        }
+
+
+        function mostrarRanking() {
+
+            const contenedor = document.getElementById(
+                "lista-ranking"
+            );
+
+            contenedor.innerHTML = "";
+
+            const clasificacion = [...equipaciones].sort(
+                (a, b) => {
+
+                    return (votos[b.id] || 0) -
+                           (votos[a.id] || 0);
+
+                }
+            );
+
+            const ganador = clasificacion[0];
+
+            const maxVotos = votos[ganador.id] || 0;
+
+            if (maxVotos > 0) {
+
+                document.getElementById(
+                    "nombre-ganador"
+                ).textContent = ganador.nombre;
+
+                document.getElementById(
+                    "votos-ganador"
+                ).textContent =
+                    maxVotos + (maxVotos === 1
+                    ? " voto de la afición"
+                    : " votos de la afición");
+
+            } else {
+
+                document.getElementById(
+                    "nombre-ganador"
+                ).textContent = "TODAVÍA NO HAY VOTOS";
+
+                document.getElementById(
+                    "votos-ganador"
+                ).textContent = "¡Sé el primero en votar!";
+
+            }
+
+            clasificacion.forEach((producto, indice) => {
+
+                const cantidad = votos[producto.id] || 0;
+
+                const fila = document.createElement("div");
+
+                fila.className = "fila-ranking";
+
+                fila.innerHTML = `
+
+                    <span class="posicion">
+                        ${indice + 1}
+                    </span>
+
+                    <span class="nombre-ranking">
+                        ${producto.nombre}
+                    </span>
+
+                    <span class="votos-ranking">
+                        ♥ ${cantidad}
+                    </span>
+
+                `;
+
+                contenedor.appendChild(fila);
+
+            });
+
+        }
+
+
+        function actualizarPagina() {
+
+            actualizarBotones();
+
+            mostrarFavoritos();
+
+            mostrarRanking();
+
+        }
+
+
+        actualizarPagina();
+
+    </script>
+
+</body>
+</html>
