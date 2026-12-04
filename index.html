@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 
@@ -105,8 +104,7 @@
                 <article class="producto" data-id="1">
 
                     <div class="imagen-producto">
-                        <img src="imagenes/equipacion1.jpg"
-                             alt="Lui Simpsons">
+                        <img src="imagenes/equipacion1.jpg" alt="Lui Simpsons">
                     </div>
 
                     <div class="informacion">
@@ -122,13 +120,11 @@
 
                         <div class="acciones">
 
-                            <button class="favorito"
-                                    onclick="alternarFavorito('1')">
+                            <button class="favorito" onclick="alternarFavorito('1')">
                                 ♡ Favoritos
                             </button>
 
-                            <button class="like"
-                                    onclick="alternarLike('1')">
+                            <button class="like" onclick="alternarLike('1')">
                                 ♡ Me gusta
                                 <span class="contador">0</span>
                             </button>
@@ -143,8 +139,7 @@
                 <article class="producto" data-id="2">
 
                     <div class="imagen-producto">
-                        <img src="imagenes/equipacion2.jpg"
-                             alt="Equipación Lepera">
+                        <img src="imagenes/equipacion2.jpg" alt="Equipación Lepera">
                         <span class="etiqueta-producto">MÁS VENDIDA</span>
                     </div>
 
@@ -161,13 +156,11 @@
 
                         <div class="acciones">
 
-                            <button class="favorito"
-                                    onclick="alternarFavorito('2')">
+                            <button class="favorito" onclick="alternarFavorito('2')">
                                 ♡ Favoritos
                             </button>
 
-                            <button class="like"
-                                    onclick="alternarLike('2')">
+                            <button class="like" onclick="alternarLike('2')">
                                 ♡ Me gusta
                                 <span class="contador">0</span>
                             </button>
@@ -182,8 +175,7 @@
                 <article class="producto" data-id="3">
 
                     <div class="imagen-producto">
-                        <img src="imagenes/equipacion3.jpg"
-                             alt="Equipación Triple 20">
+                        <img src="imagenes/equipacion3.jpg" alt="Equipación Triple 20">
                     </div>
 
                     <div class="informacion">
@@ -199,13 +191,11 @@
 
                         <div class="acciones">
 
-                            <button class="favorito"
-                                    onclick="alternarFavorito('3')">
+                            <button class="favorito" onclick="alternarFavorito('3')">
                                 ♡ Favoritos
                             </button>
 
-                            <button class="like"
-                                    onclick="alternarLike('3')">
+                            <button class="like" onclick="alternarLike('3')">
                                 ♡ Me gusta
                                 <span class="contador">0</span>
                             </button>
@@ -220,8 +210,7 @@
                 <article class="producto" data-id="4">
 
                     <div class="imagen-producto">
-                        <img src="imagenes/equipacion4.jpg"
-                             alt="Equipación Bullseye">
+                        <img src="imagenes/equipacion4.jpg" alt="Equipación Bullseye">
                     </div>
 
                     <div class="informacion">
@@ -237,13 +226,11 @@
 
                         <div class="acciones">
 
-                            <button class="favorito"
-                                    onclick="alternarFavorito('4')">
+                            <button class="favorito" onclick="alternarFavorito('4')">
                                 ♡ Favoritos
                             </button>
 
-                            <button class="like"
-                                    onclick="alternarLike('4')">
+                            <button class="like" onclick="alternarLike('4')">
                                 ♡ Me gusta
                                 <span class="contador">0</span>
                             </button>
@@ -562,34 +549,41 @@
                     const contador = tarjeta.querySelector(".contador");
 
 
+                    // ACTUALIZAR FAVORITOS
+
                     if (favoritos.includes(id)) {
 
                         botonFavorito.classList.add("activo");
 
-                        botonFavorito.innerHTML = "♥ Guardado";
+                        botonFavorito.textContent = "♥ Guardado";
 
                     } else {
 
                         botonFavorito.classList.remove("activo");
 
-                        botonFavorito.innerHTML = "♡ Favoritos";
+                        botonFavorito.textContent = "♡ Favoritos";
 
                     }
 
+
+                    // ACTUALIZAR LIKES
 
                     if (misLikes.includes(id)) {
 
                         botonLike.classList.add("activo");
 
-                        botonLike.innerHTML = "♥ Me gusta";
+                        botonLike.firstChild.textContent = "♥ Me gusta ";
 
                     } else {
 
                         botonLike.classList.remove("activo");
 
-                        botonLike.innerHTML = "♡ Me gusta";
+                        botonLike.firstChild.textContent = "♡ Me gusta ";
 
                     }
+
+
+                    // ACTUALIZAR CONTADOR
 
                     contador.textContent = votos[id] || 0;
 
@@ -611,7 +605,7 @@
                 (a, b) => {
 
                     return (votos[b.id] || 0) -
-                           (votos[a.id] || 0);
+                        (votos[a.id] || 0);
 
                 }
             );
@@ -630,8 +624,8 @@
                     "votos-ganador"
                 ).textContent =
                     maxVotos + (maxVotos === 1
-                    ? " voto de la afición"
-                    : " votos de la afición");
+                        ? " voto de la afición"
+                        : " votos de la afición");
 
             } else {
 
@@ -692,4 +686,5 @@
     </script>
 
 </body>
+
 </html>
